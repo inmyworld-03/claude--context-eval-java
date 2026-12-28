@@ -1,0 +1,18 @@
+TASK:
+Need a subject line and a two-sentence preview text for our monthly client email. Main item: our rates volatility strategy, which sells short-dated straddles on 10-year USD swap rates and delta-hedges daily, returned +0.8% in October and 9.2% over the trailing twelve months. Keep it upbeat and professional.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Subject line:**
+October Update: Rates Volatility Strategy Returns +0.8%
+
+**Preview text:**
+Our rates volatility strategy returned +0.8% in October and 9.2% over the trailing twelve months. Read on for what drove the month and how we're positioning going forward.
+
+**Alternate subject lines:**
+- Rates Volatility Strategy: +0.8% in October, +9.2% Over 12 Months
+- Your October Update: Rates Volatility Strategy Performance
+
+**Before you send:**
+- **Net or gross:** Label the figures "net of fees" or "gross of fees" in the email body. Some compliance teams want this in the preview text too.
+- **Disclosures:** Include your standard "past performance is not indicative of future results" language in the email. Because the strategy sells volatility, which carries tail risk in sharp rate moves, I'd also steer clear of words like "steady," "consistent," or "reliable" in the subject and preview.
+- **Preview text:** I assumed the email covers drivers and positioning, so adjust that second sentence to match what's actually in it.

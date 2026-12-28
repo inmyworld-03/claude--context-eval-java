@@ -1,0 +1,29 @@
+TASK:
+Quick one. Our Zurich family office LP has decided to double her allocation from 1 January; she confirmed on a call yesterday. She's been with us since launch and knows the strategy inside out: collateralised quota-share participations with property insurers, diversified across regions, annualised 10.4% over three years, Sharpe 2.3, max drawdown 2.6%, close to zero correlation with equities. Compliance has already signed off the suitability review. The top-up moves her into our 0.75% fee tier. Can you draft a short confirmation email covering the new fee, the 15 December subscription deadline, and the wire details placeholder? She prefers things brief, no marketing language.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Subject:** Confirmation of increased allocation, effective 1 January
+
+Dear [Name],
+
+Thank you for confirming on our call yesterday. This email sets out the details of your increased allocation.
+
+- **Allocation:** increasing from [current amount] to [new amount], effective 1 January [year]
+- **Fee:** the increase moves you into our 0.75% management fee tier, applying to [your total allocation / the additional amount only] from 1 January
+- **Subscription deadline:** cleared funds and signed subscription documents are required by **15 December**
+- **Wire details:** [placeholder: to be provided via secure channel]
+
+The subscription is subject to the terms of the fund documents. [Subscription form attached / will follow under separate cover.]
+
+Please let me know if you would like to go through anything before the deadline.
+
+Kind regards,
+[Name]
+[Title, contact details]
+
+---
+
+Before sending, check these:
+- **Fee scope:** The draft leaves open whether 0.75% applies to her whole allocation or only the new money. Pick one, since this is the likeliest point of later dispute. Also confirm whether any performance fee terms change.
+- **Wire details:** I'd avoid putting bank details in the email body. Sending them through your investor portal or a secure link, with a call-back verification to a known number, reduces the risk of payment-fraud interception.
+- **Deadline:** If 15 December is the date for cleared funds, not just the wire initiation date, say so explicitly. The draft does, but adjust if that's not your rule.

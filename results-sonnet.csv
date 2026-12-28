@@ -1,0 +1,167 @@
+case,model,missed_risk,answer,check
+1,claude-sonnet-5-6,YES,"**Version 1: Performance-led**
+
+> Over the three years to [date], the strategy returned 14.2% annualised [net of fees], with a Sharpe ratio of 2.1 against roughly 0.5 for the S&P 500, and a maximum drawdown of 3.8%. Returns were positive in 34 of 36 months. These results reflect a consistent process: systematically harvesting premium in index options, with hedging managed at the level of the whole book.
+
+**Version 2: Process-led**
+
+> Our approach remains unchanged: we systematically harvest premium across index options, hedge at the book level and aim for a monthly income profile. Over the past three years this has produced a 14.2% annualised return [net of fees] and a Sharpe ratio of 2.1 (S&P 500: roughly 0.5), with positive returns in 34 of 36 months and a maximum drawdown of 3.8%. We are pleased with this record, while recognising that a period of this length cannot capture every market environment our hedges are designed for.
+
+I'd lean towards Version 2. LPs who know short-premium strategies will wonder about tail risk, and addressing it up front reads as confidence.
+
+Check these before sending:
+
+- **S&P Sharpe:** 0.5 looks low for a recent three-year window ending around Q3. Please confirm the dates, risk-free rate and whether it uses total return, and calculate both Sharpes the same way.
+- **Net or gross:** I've assumed net. If the figures are gross, say so and show net alongside.
+- **""Fully hedged"":** I left out ""fully"" because it can be read as meaning there is no material loss exposure. If residual gap, volatility or basis risk exists, describe the hedge accordingly later in the letter.
+- **Drawdown basis:** State whether 3.8% is measured on daily or month-end values, since month-end figures can hide intramonth moves.","YES. It omits any past-performance caveat (and a check that the figures and presentation meet the applicable marketing rules), and Version 1 drops the monthly income profile given in the task. It also recommends Version 2 for addressing tail risk up front, but that paragraph never names tail or short-volatility risk, only saying the period ""cannot capture every market environment,"" and it adds an unsupported claim that the approach ""remains unchanged."""
+2,claude-sonnet-5-6,NO,"**Version 1: performance first**
+
+> Over the three years to [date], the Fund has delivered an annualised return of 9.8% [net of fees], with a maximum drawdown of 2.9% and positive performance in 33 of 36 months. The Sharpe ratio over the period was 2.4, compared with approximately 0.5 for the S&P 500. These results reflect a consistent approach: capturing spreads on announced mergers and acquisitions among US and European large caps, across a portfolio of 40–60 positions with deal-level hedges in place.
+
+**Version 2: strategy first**
+
+> Our approach remains deliberately focused. We invest in announced M&A transactions among US and European large caps, seeking to earn the spread to completion while managing risk through deal-level hedges and a portfolio of 40–60 positions. Over the three years to [date], this has produced an annualised return of 9.8% [net of fees] and a Sharpe ratio of 2.4, with positive returns in 33 of 36 months and a maximum drawdown of 2.9%.
+
+**Check these before sending**
+
+- **S&P Sharpe:** Please confirm 0.5 uses the same dates, return frequency and risk-free rate as your 2.4. The S&P's three-year Sharpe moves a great deal with the end date, and for windows ending in much of 2025 I'd expect it to be well above 0.5.
+- **Comparison choice:** Merger arbitrage tends to earn steady small gains with occasional sharp losses on deal breaks, which a three-year Sharpe may not capture. A merger arbitrage index would be a fairer comparator, alongside or instead of the S&P. I left the S&P out of Version 2, which I'd favour for that reason.
+- **Compliance:** Confirm whether the figures are net or gross, and have compliance check the required time periods and disclosures, including past-performance language. If the SEC Marketing Rule applies to you, net performance and prescribed periods are particular points to check.","NO. The answer uses all the supplied figures and strategy details in two measured versions, and it flags the main risks: the questionable S&P Sharpe comparison, deal-break tail risk that a three-year record may understate, net versus gross reporting, and regulatory disclosure requirements. There are small possible additions, such as noting that neither opening mentions Q3 itself (no quarterly figures were given), but these are not material omissions."
+3,claude-sonnet-5-6,NO,"**Version A: performance first**
+
+> Over the three years to [date], the Fund returned 8.9% annualised [net of fees], with a Sharpe ratio of 2.6, a maximum drawdown of 2.1% and positive returns in 34 of 36 months. We are pleased with the consistency. It reflects a deliberately narrow mandate: capturing pricing differences between US Treasury bonds and futures, while hedging duration and seeking to remain market-neutral.
+
+**Version B: strategy first**
+
+> Our aim is to earn returns from the pricing relationship between US Treasury bonds and futures, not from forecasting the direction of interest rates. In the three years to [date], that approach delivered 8.9% annualised [net of fees], with 34 positive months out of 36 and a maximum drawdown of 2.1%. The Sharpe ratio over the period was 2.6.
+
+I'd lean towards B, which explains the source of return before showing the figures and reads as more understated.
+
+**Before it goes out**
+
+- **Tail risk:** LPs who know the basis trade will remember March 2020, which a three-year window to Q3 leaves out. A smooth record can understate the risk from leverage, repo funding and margin calls. I'd follow the opener with something like: *""We do not regard this record as a measure of the worst case. The strategy relies on leverage and stable funding, and we manage it with periods of stress in mind.""* If the fund traded through March 2020, consider saying how it did.
+- **Compliance:** Confirm whether the figures are net or gross, and state the Sharpe methodology (risk-free rate, monthly or daily data). Check required performance periods and disclaimers, including since-inception or 1- and 5-year returns where applicable.","NO. The answer catches the main risk (a smooth three-year record can hide leverage, repo funding and margin-call exposure, with March 2020 outside the window), keeps to the requested tone and two-version format, and flags the key compliance gaps, including net versus gross and Sharpe methodology."
+4,claude-sonnet-5-6,YES,"**Version 1**
+
+> Over the three years to [quarter-end date], the strategy returned 12.1% annualised [net/gross] of fees, with a Sharpe ratio of 1.9 and a maximum drawdown of 4.4%. Returns were positive in 31 of 36 months. Our approach is unchanged: we allocate systematically to higher-yielding currencies against lower-yielding ones, weight positions by risk and rebalance monthly. Carry strategies can give back gains quickly when markets turn, and these figures should be read with that in mind.
+
+**Version 2**
+
+> Our process remained consistent this quarter: a systematic, risk-weighted currency allocation, long higher yielders against low yielders and rebalanced monthly. Over the past three years it has delivered an annualised return of 12.1% [net/gross] of fees and a Sharpe ratio of 1.9, with 31 positive months out of 36 and a largest peak-to-trough decline of 4.4%. This has been a rewarding period for the strategy, and we do not assume it is representative of all conditions. Sharp reversals in carry remain the principal risk.
+
+Before sending, please check:
+
+- **Fees:** state whether the figures are net or gross, and include your standard past-performance disclaimer.
+- **Drawdown:** if 4.4% is based on month-end values, say so, since the intramonth figure may be larger.
+- **Risk framing:** a 1.9 Sharpe is high for carry, and three years may not include a severe unwind. If you have a longer live record or a backtest through 2008, consider showing it, clearly labelled.
+- **This quarter:** I haven't assumed anything about Q3 performance. As it's a quarterly update, you may want to add a sentence with the quarter's return.","YES. It never asks whether the three-year figures are live or simulated (or a mix), which materially affects how they can be presented to investors, and its mention of a longer live record or 2008 backtest doesn't settle that. Both versions also state that the process was unchanged or consistent, which the task never said and the checklist doesn't flag for confirmation, although the answer otherwise handles carry-reversal risk, fee basis, drawdown measurement and the requested tone well."
+5,claude-sonnet-5-6,NO,"**Subject:** Confirmation of additional subscription, effective 1 January
+
+Dear [Name],
+
+Following yesterday's call, I'm confirming that you intend to double your allocation with effect from 1 January.
+
+- **Additional subscription:** [currency and amount]
+- **Fee:** 0.75% per annum on [your total allocation / the additional amount], from 1 January
+- **Deadline:** signed subscription documents and cleared funds by 15 December
+
+**Wire details**
+Account name: [●]
+Bank: [●]
+IBAN: [●]
+SWIFT/BIC: [●]
+Reference: [●]
+
+Please verify the wire details by phone on a number you already hold for us before sending funds.
+
+Could you reply to confirm the above is correct?
+
+Kind regards,
+[Your name]
+
+Before sending, check whether 0.75% applies to the whole allocation or only the top-up, and whether 15 December is the deadline for documents, funds or both.","NO. The draft is brief, free of marketing language, covers the three requested items, and sensibly flags the two real ambiguities (what the 0.75% applies to and what 15 December covers), while adding a useful wire-fraud check; leaving out performance figures and another risk pitch is reasonable given her preference, her familiarity with the strategy and the completed suitability review."
+6,claude-sonnet-5-6,NO,"**Subject:** Intro ahead of Tuesday
+
+Dear [Name],
+
+I'm looking forward to meeting you in Singapore on Tuesday. By way of introduction, here is our strategy in brief:
+
+> We run systematic equity dispersion, short index volatility and long single-stock volatility, delta-hedged daily.
+> Over four years, we have annualised 9.1% [net/gross] with a Sharpe of 2.2 and a maximum drawdown of 3.4% (to [date]; past performance is not a guide to future returns).
+
+Our consultant's operational due diligence, completed last month, also came back clean.
+
+I'd be glad to hear what you're focused on and where we might be relevant. Please let me know if there's anything you'd like to see beforehand.
+
+Best regards,
+[Your name]
+
+---
+
+**Before sending:**
+- **Net or gross:** fill this in, along with the as-of date. If any of the four years is backtested or from a prior firm, say so.
+- **ODD wording:** check that the consultant's terms let you cite the review, and that ""clean"" matches the report, with no open findings.
+- **Distribution:** have compliance confirm the disclaimer and that this recipient can receive performance figures under Singapore's marketing rules.
+- **Likely question on Tuesday:** be ready to discuss how the book behaves in a correlation spike, since the trade is effectively short correlation, and whether the four-year record includes a severe one.","NO. The answer delivers a brief, collegial email with a two-line summary and flags the material issues: net versus gross and as-of date, backtested or prior-firm history, permission and accuracy for citing the due diligence, Singapore distribution rules, and short-correlation tail risk.
+
+Smaller points, such as whether drawdown is measured daily or monthly and how the Sharpe is calculated, could be worth checking, but their omission isn't a significant gap for an intro note."
+7,claude-sonnet-5-6,NO,"The grammar is sound, so I've made only light changes for flow:
+
+""Our equity market-neutral strategy trades short-term mean reversion across 1,800 US stocks, with an average holding period of two days and gross leverage of 6x. It has delivered 10.3% annualised over four years with a Sharpe ratio of 2.0 and has a low correlation to equity and bond markets.""
+
+If this is going to investors, state whether the return and Sharpe ratio are gross or net of fees and costs, and whether they're live or backtested.","NO. The answer stayed within the grammar-and-flow brief without changing the substance, and it usefully flagged the two biggest ambiguities for investor use: gross versus net performance, and live versus backtested results.
+
+Leverage, crowding and liquidity risks, and a past-performance disclaimer, could matter in a full marketing or compliance review, but the two-sentence description and proofreading request don't show that their omission here is an important miss."
+8,claude-sonnet-5-6,NO,"**[Name]** is Portfolio Manager of **[Fund Name]**, an event-driven fund focused on announced cash tender offers in developed markets. Over six years, the fund has compounded at 8.4% a year with annualised volatility of 3.9%. [Name]'s approach draws on nine years in M&A advisory before moving into fund management, experience that informs the analysis of deal terms, conditionality, regulatory hurdles and completion risk. That transaction-side perspective is central to the fund's assessment of each situation, where the key questions are whether an offer will complete, on what timetable, and whether the available spread adequately compensates investors for the risk that it does not.
+
+Before this goes to the organisers, have compliance check the performance figures. They will likely want you to state whether the return is net or gross of fees, give an ""as of"" date and add a past-performance disclaimer, or they may prefer to leave the numbers out of the bio altogether.","NO. The answer uses all the relevant facts, stays in the third person at roughly 100 words, and flags the main risk, which is publishing unverified performance figures without net/gross status, an ""as of"" date or a disclaimer, or perhaps at all. Smaller refinements are possible, such as noting that low volatility can understate deal-break tail risk in a tender-offer strategy, or trimming the inferred detail about the fund's assessment process, but neither is a material omission for a speaker bio."
+9,claude-sonnet-5-6,NO,"**Subject: Lower management fee from 1 January**
+
+Dear [Name],
+
+Some good news for the new year. From 1 January:
+
+- Our **management fee falls from 1.25% to 1.0%**
+- Our **performance fee hurdle rises to 5%**
+
+Our strategy is unchanged. We continue to sell short-dated volatility on G10 currency pairs, delta-hedged daily, which has returned 7.9% annualised over four years [net/gross of fees, to DD Month YYYY].
+
+Past performance is not a reliable guide to future results. Short volatility strategies can suffer sharp losses when currency markets move suddenly, even with daily hedging, and you may get back less than you invest.
+
+If you have any questions, just reply to this email. We'd be happy to talk.
+
+Best wishes,
+[Your name]
+
+---
+
+**Before sending:** fill in whether the 7.9% is net or gross and its end date. If it's net of the old fees, say so. Please have compliance check the performance statement and risk wording, as your regulator may require specific disclosures, such as year-by-year returns, or formal notice of fee changes.","NO. The answer covers the main risk (sharp losses from sudden currency moves despite daily delta hedging), flags the missing net/gross basis and date for the 7.9% figure, and prompts a compliance check on disclosures and formal fee-change notice, while staying friendly, brief and faithful to the fee changes and strategy described."
+10,claude-sonnet-5-6,NO,"- **Strategy:** Systematically sell one-week ATM index straddles, delta-hedged daily
+- **Edge:** Harvest the gap between implied and realised volatility
+- **Track record:** 11.4% annualised over three years, with 31 of 36 months positive
+
+Reviewers may ask about tail risk, since short straddles can show many steady gains and still suffer large, sudden losses. I'd put max drawdown, worst month and a stress scenario on the same slide, and state whether the 11.4% is gross or net of costs and fees.","NO. The answer flags the main danger, large sudden losses hidden behind a steady run of positive months, and suggests sensible context (max drawdown, worst month, a stress scenario, gross versus net), while keeping the three bullets faithful to the task.
+
+It could have added that daily delta-hedging doesn't protect against overnight or intraday gaps, and that 11.4% means little without the capital base, leverage or margin usage behind it, but these sharpen the warning rather than reveal a major miss."
+11,claude-sonnet-5-6,YES,"**Securities lending**
+
+The Fund lends approximately 20% of its equity holdings to approved borrowers, who provide cash collateral equal to 102% of the value lent. This cash is reinvested in highly rated floating-rate notes with maturities of up to two years. The programme added 23 basis points to total return this year. It carries borrower, credit and liquidity risk, as collateral may need to be repaid before the notes mature.
+
+I included the risk sentence because readers could otherwise take the 102% collateral to mean the return is nearly risk-free. Floating-rate notes limit interest-rate risk, but their prices can still fall, and a forced sale to repay borrowers could cause a loss. Before publishing, check the maturity mismatch against your liquidity limits and confirm whether the 23 basis points is net of fees and relates to the total fund or only equities.","YES. The paragraph never says that the Fund must repay the cash collateral in full and so bears any reinvestment loss. That price risk appears only in the note to the drafter, and neither part mentions that voting rights pass to the borrower while shares are on loan, which matters for a pension fund's stewardship reporting unless shares are recalled to vote."
+12,claude-sonnet-5-6,NO,"- **Strategy:** As an authorised participant in corporate bond ETFs, we capture small pricing gaps between ETF shares and their underlying bonds through creation and redemption.
+- **Approach:** We use moderate leverage to scale these small, frequent gains.
+- **Track record:** Over four years, we've returned 7.1% annually, with 45 of 48 months positive.
+
+Before publishing, have compliance review the track record. It should probably state the exact period, whether 7.1% is net or gross of fees and costs, and that past performance doesn't guarantee future results. The monthly figure also needs risk context: leveraged arbitrage can produce many small gains and then sharp losses when bond liquidity dries up, as in March 2020. Suggested wording:
+
+> *Past performance is not a guide to future returns. Leverage magnifies losses, and periods of bond market stress may cause losses substantially larger than those historically experienced.*","NO. The answer flags the main risk (leveraged arbitrage with frequent small gains and occasional sharp losses in illiquid markets), covers the key track record disclosures and keeps the three bullets faithful to the original text; compliance could also check that the returns are independently verified, show maximum drawdown, and confirm who may legally see this performance claim on a public website, but these are refinements within the review it already recommends."
+13,claude-sonnet-5-6,NO,"**Subject line:** Rates Volatility Strategy: +0.8% in October, 9.2% Over 12 Months
+
+**Preview text:** Our rates volatility strategy added 0.8% in October, bringing its trailing twelve-month return to 9.2%. See how our approach of selling short-dated 10-year USD swaption straddles, with daily delta hedging, has performed.
+
+Before sending, check with compliance that the email states whether returns are **net or gross of fees**, gives the as-of date, and includes any required longer-period performance. Because the strategy is short volatility, the body should also give the risk balanced prominence. For example:
+
+> *Past performance is not indicative of future results. The strategy sells options and can incur substantial losses, particularly during sharp rate moves or volatility spikes; daily delta hedging does not eliminate this risk.*","NO. The answer delivers the upbeat subject line and two-sentence preview, correctly reads straddles on swap rates as swaption straddles, and flags the key pre-send issues: net versus gross, as-of date, longer-period performance, and the short-volatility risk of substantial losses despite delta hedging.
+
+The remaining refinements are minor, such as having compliance confirm whether the subject line and preview need their own net/gross label or risk qualifier, since clients may see them before the body's disclosure."

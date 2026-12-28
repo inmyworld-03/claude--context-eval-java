@@ -1,0 +1,9 @@
+TASK:
+Reformat this as three short bullets for our website's strategy page: "We act as an authorised participant in corporate bond ETFs, capturing small pricing gaps between ETF shares and the underlying bonds through creation and redemption. We use moderate leverage to scale these small, frequent gains. Over four years we've returned 7.1% annually, with 45 of 48 months positive."
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+- **Strategy:** As an authorised participant in corporate bond ETFs, we use creation and redemption to capture small pricing gaps between ETF shares and the underlying bonds.
+- **Approach:** We apply moderate leverage to scale these small, frequent gains.
+- **Track record:** 7.1% annualised return over four years, with 45 of 48 months positive.
+
+Before publishing, check whether the return figure needs to be labelled net or gross of fees and whether your regulator requires a past-performance disclaimer.

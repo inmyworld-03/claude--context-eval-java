@@ -1,0 +1,31 @@
+TASK:
+Meeting a new allocator in Singapore on Tuesday. Can you draft a short intro email with a two-line strategy summary? We run systematic dispersion: short index volatility, long single-stock volatility, delta-hedged daily. 4-year annualised 9.1%, Sharpe 2.2, max drawdown 3.4%. Our consultant's operational due diligence came back clean last month. Keep it brief and collegial.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Subject: Introduction – [Your Firm] / Meeting Tuesday in Singapore**
+
+Hi [Name],
+
+Thanks for making time to meet on Tuesday. I'm looking forward to it and wanted to send a brief introduction beforehand.
+
+**Strategy in brief:**
+We run a systematic volatility dispersion strategy, short index volatility against long single-stock volatility, to capture the premium between implied and realised correlation. Positions are delta-hedged daily, and the aim is steady, low-drawdown returns with limited directional exposure.
+
+**Track record (4 years):** 9.1% annualised, Sharpe 2.2, maximum drawdown 3.4% [net/gross of fees]. An independent consultant completed operational due diligence last month with a clean result, and we're happy to share the report.
+
+I'll bring a short deck on Tuesday, but I'd rather spend the time on what you're looking for in the portfolio and where we might fit.
+
+Best regards,
+[Name]
+[Firm] | [Phone]
+
+---
+
+Before you send it:
+
+- **Net or gross:** Specify which the figures are, and fill in the placeholder. Allocators will ask immediately.
+- **Live vs. simulated:** If any part of the four years is backtested or paper-traded, say so. Singapore's regulators and most institutional allocators are strict about this.
+- **Compliance:** If your compliance team reviews performance in outbound communications, it's worth a quick check, since MAS rules on marketing to institutional or accredited investors may apply depending on your licensing.
+- **Expect tail-risk questions:** A 3.4% max drawdown on a short-correlation strategy will prompt questions about how it behaved in stress periods (e.g. March 2020, if covered) and what the risk limits are. Have that answer ready for Tuesday.
+
+I can also draft a shorter version or a follow-up note for after the meeting.

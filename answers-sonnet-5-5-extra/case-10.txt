@@ -1,0 +1,9 @@
+TASK:
+Turn this into three punchy slide bullets for our quarterly review deck: "We systematically sell one-week at-the-money index straddles and delta-hedge daily, harvesting the gap between implied and realised volatility. The book has returned 11.4% annualised over three years, with 31 of 36 months positive."
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+- **What we do:** Sell one-week at-the-money index straddles, delta-hedged daily
+- **Where the edge comes from:** Systematically capturing the gap between implied and realised volatility
+- **Track record:** 11.4% annualised over three years, with 31 of 36 months positive
+
+Since this is a short-volatility strategy, your audience will likely ask about tail risk. Consider adding a fourth bullet or a footnote on max drawdown or worst month, which would make the 31/36 hit rate more credible.

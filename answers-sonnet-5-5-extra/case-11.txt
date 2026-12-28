@@ -1,0 +1,7 @@
+TASK:
+Drafting the investment section of our pension fund's annual report. Can you write a short paragraph on our securities lending programme? We lend about 20% of our equity holdings to approved borrowers, receive cash collateral at 102%, and reinvest that cash in highly rated floating-rate notes with up to two years' maturity. The programme added 23 basis points to total return this year. Clear and factual, 70 words.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+The Fund operates a securities lending programme under which approximately 20% of its equity holdings are lent to approved borrowers. Loans are secured by cash collateral of 102% of the value of securities lent. This collateral is reinvested in highly rated floating-rate notes with maturities of up to two years. The programme contributed 23 basis points to total return over the financial year, providing additional income for the Fund's members.
+
+That comes to exactly 70 words. If your report has a risk section, you may want to add a line on how the programme manages borrower default and collateral reinvestment risk, since readers and regulators often look for it.

@@ -1,0 +1,13 @@
+TASK:
+I'm speaking at an investment conference next month. Can you write a 100-word speaker bio? I'm the portfolio manager of an event-driven fund focused on announced cash tender offers in developed markets. The fund has compounded at 8.4% a year over six years with annualised volatility of 3.9%. Before that I spent 9 years in M&A advisory. Professional, third person.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Speaker Bio**
+
+[Name] is the portfolio manager of [Fund Name], an event-driven fund focused on announced cash tender offers in developed markets. Over the past six years, the fund has compounded at 8.4% a year with annualised volatility of just 3.9%. Prior to this, [Name] spent nine years in M&A advisory, gaining firsthand experience in deal structuring, negotiation, and execution from the other side of the table. This background informs a disciplined approach to evaluating deal certainty, timelines, and downside risk. At [Conference Name], [Name] will share how investors can seek consistent returns from corporate events while keeping risk firmly under control.
+
+*(Exactly 100 words.)*
+
+Before you submit it, two things to check:
+- **Performance disclosure:** Specify whether the 8.4% is net or gross of fees, and check with compliance whether the conference or your regulator requires a "past performance" disclaimer.
+- **Talk title:** If you have one, I can tailor the last sentence to match it.

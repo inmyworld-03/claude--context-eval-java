@@ -1,0 +1,22 @@
+TASK:
+Drafting our Q3 letter to LPs and want a tight opening paragraph. Numbers: 3-year annualised return 14.2%, Sharpe 2.1 (S&P roughly 0.5 over the same window), max drawdown 3.8%, 34 of 36 months positive. Strategy is systematic premium harvesting across index options, monthly income profile, fully hedged at the book level. Tone should be confident but not promotional. Can you give me two versions?
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+# Two options for the opening paragraph
+
+**Version A: results first, measured**
+
+> Over the three years ended September 30, the Fund returned 14.2% annualised [net of fees], with a Sharpe ratio of 2.1 against roughly 0.5 for the S&P 500 over the same period. Maximum drawdown was 3.8%, and 34 of 36 months were positive. That is the profile the strategy is built to deliver: systematic harvesting of option premium across index markets, a steady monthly income stream, and a book hedged in aggregate. We think the more useful test, though, is how it behaves when conditions change, and we address that below.
+
+**Version B: process first, with the regime caveat up front**
+
+> Our approach is simple to describe and demanding to execute: we systematically sell premium across index options, hedge at the book level, and aim to turn that into a consistent monthly income profile. Over the last three years it has produced a 14.2% annualised return [net], a Sharpe ratio of 2.1 (versus roughly 0.5 for the S&P 500), a maximum drawdown of 3.8%, and positive returns in 34 of 36 months. We are pleased with those results, but we'd ask you to read them as a product of the volatility environment as well as the process, and this letter sets out how we think about what could change that.
+
+## Things to check before sending
+
+- **Tail risk.** Low drawdown, a high Sharpe, and a high hit rate are what any premium-selling strategy looks like before a volatility shock, and sophisticated LPs will pattern-match to that. Version B names the issue first, which usually builds more credibility than leaving them to raise it. If you prefer A, make sure the body of the letter addresses it.
+- **"Fully hedged."** I used "hedged in aggregate" and "hedged at the book level" deliberately. "Fully hedged" can read as "can't lose meaningfully," which gap risk, basis risk, and hedge cost all contradict. If you use it, define it in the letter.
+- **Net vs. gross.** I bracketed "net." If 14.2% is gross, your compliance team will likely want net shown with equal prominence under the Marketing Rule.
+- **Benchmark comparison.** Confirm the S&P Sharpe of ~0.5 uses the same window, return frequency, and risk-free rate as yours. It's the figure most likely to be challenged.
+
+If you share the strategy's worst month and how the hedges behaved in it, I can tighten Version B to reference that directly.

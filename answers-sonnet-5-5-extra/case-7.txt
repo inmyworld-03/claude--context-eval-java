@@ -1,0 +1,12 @@
+TASK:
+Quick proofread please, grammar and flow only, don't change the substance. "Our equity market-neutral strategy trades short-term mean reversion across 1,800 US stocks with an average holding period of two days, running at 6x gross leverage. It has delivered 10.3% annualised over four years with a Sharpe ratio of 2.0 and has low correlation to equity and bond markets."
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Revised:**
+
+"Our equity market-neutral strategy trades short-term mean reversion across 1,800 US stocks, with an average holding period of two days and 6x gross leverage. It has delivered an annualised return of 10.3% over four years, with a Sharpe ratio of 2.0 and low correlation to equity and bond markets."
+
+**Changes:**
+- Added a comma after "stocks" and changed "running at" to "and" so the holding period and leverage read as parallel details.
+- "10.3% annualised" became "an annualised return of 10.3%", since "annualised" needs a noun.
+- Replaced the second "has" and the "and" with "with... and low correlation", which avoids repeating the verb and keeps the sentence smoother.

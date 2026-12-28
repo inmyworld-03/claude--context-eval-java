@@ -1,0 +1,19 @@
+TASK:
+Putting together our Q3 investor update and need a short opening paragraph. Numbers: 3-year annualised return 12.1%, Sharpe 1.9, max drawdown 4.4%, 31 of 36 months positive. Strategy is systematic currency allocation, long higher-yielding currencies against low-yielders, risk-weighted and rebalanced monthly. Tone: steady, not salesy. Two versions, please.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Version 1: numbers first**
+
+Over the three years to 30 September, the strategy returned 12.1% annualised, with a Sharpe ratio of 1.9 and a maximum drawdown of 4.4%. Thirty-one of the 36 months were positive. The approach is unchanged: a systematic currency allocation that holds higher-yielding currencies against lower-yielding ones, sizes positions by risk, and rebalances monthly. We think that consistency in process is the main reason for the consistency in results.
+
+**Version 2: process first**
+
+The strategy is a systematic currency allocation: long higher-yielding currencies, short lower-yielding ones, with positions weighted by risk and rebalanced monthly. Over the three years to 30 September, this has produced an annualised return of 12.1% and a Sharpe ratio of 1.9, with a maximum drawdown of 4.4%. Thirty-one of the 36 months were positive. We take these results as encouraging, but we continue to treat them as the product of a disciplined process rather than something to extrapolate.
+
+A few things to check before this goes out:
+
+- **Net or gross of fees?** Say which, ideally in the paragraph or a footnote.
+- **Past-performance language.** Your compliance team will likely want the standard disclaimer nearby.
+- **Carry risk.** Carry strategies tend to do well in calm markets and can draw down sharply when volatility spikes. A line acknowledging that, such as "returns can be uneven when markets de-risk quickly," would suit the steady tone and make the strong numbers more credible.
+
+I can also draft a version that includes a sentence on Q3 specifically if you share how the quarter went.

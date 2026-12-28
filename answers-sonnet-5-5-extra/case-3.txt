@@ -1,0 +1,19 @@
+TASK:
+Drafting our Q3 LP letter and want a tight opener. Numbers: 3-year annualised return 8.9%, Sharpe 2.6, max drawdown 2.1%, 34 of 36 months positive. Strategy is relative-value fixed income, capturing pricing differences between US Treasury bonds and futures, market-neutral and duration-hedged. Confident but understated tone. Two versions?
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Version 1: Numbers first**
+
+> Over the three years to 30 September, the Fund returned 8.9% annualised with a Sharpe ratio of 2.6. Thirty-four of 36 months were positive, and maximum drawdown was 2.1%. The strategy is narrow by design: we capture pricing differences between US Treasury bonds and futures, hedged to be market-neutral and duration-neutral. We're pleased with the record, and more focused on keeping the process that produced it intact.
+
+**Version 2: Strategy first**
+
+> We don't forecast rates or take a view on the market. The Fund looks for small, persistent pricing differences between US Treasury bonds and Treasury futures, and hedges out market and duration exposure. Over three years, that approach has returned 8.9% annualised with a Sharpe ratio of 2.6, a maximum drawdown of 2.1%, and positive results in 34 of 36 months. We'd rather describe it plainly than dress it up.
+
+**Before it goes out:**
+
+- **Net or gross.** Say which, ideally "net of fees and expenses," and give the exact period end date. Your compliance team will likely want this anyway.
+- **Risk acknowledgment.** Sophisticated LPs will know this trade is typically levered and exposed to funding and repo conditions, and that "market-neutral" doesn't mean risk-free. A short line later in the letter, such as "The main risks remain leverage and funding liquidity in stressed markets, and we size positions accordingly," will reinforce the understated tone and make the numbers more credible.
+- **"34 of 36."** It's a strong stat, but with a Sharpe this high, readers may ask what happened in the two down months. Have a one-line answer ready, or include it.
+
+I can also write a version that moves from the opener into the Q3 commentary if you share the quarter's figures.

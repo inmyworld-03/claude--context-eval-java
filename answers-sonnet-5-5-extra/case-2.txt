@@ -1,0 +1,20 @@
+TASK:
+Drafting our Q3 investor letter and need a crisp opening paragraph. Numbers: 3-year annualised return 9.8%, Sharpe 2.4 (S&P around 0.5 over the same period), max drawdown 2.9%, 33 of 36 months positive. Strategy is event-driven, capturing spreads on announced M&A deals across US and European large caps, 40–60 positions, deal-level hedges in place. Tone should be measured and confident. Two versions, please.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Version 1: results first**
+
+> Over the three years to [30 September], the Fund returned 9.8% annualised [net of fees], with a Sharpe ratio of 2.4 against roughly 0.5 for the S&P 500 over the same period. Maximum drawdown was 2.9%, and 33 of 36 months were positive. These results come from a deliberately narrow strategy: capturing spreads on announced M&A transactions among US and European large caps, through a diversified book of 40-60 positions with hedges at the deal level.
+
+**Version 2: process first**
+
+> Our approach is simple to describe and demanding to execute. We invest in announced mergers and acquisitions among large US and European companies, earn the spread between market price and deal price as transactions close, and hedge each position individually. That spread is compensation for underwriting deal-completion risk, which we manage through selection, sizing and hedging rather than avoid. Over the past three years, this discipline has delivered a 9.8% annualised return [net], a Sharpe ratio of 2.4 (versus roughly 0.5 for the S&P 500), a maximum drawdown of 2.9%, and positive returns in 33 of 36 months. We are pleased with the record, and remain more focused on its repeatability than on any single period.
+
+A few things to check before sending:
+
+- **Net vs. gross:** Specify which the 9.8% is. If you show gross anywhere, regulators (e.g. the SEC Marketing Rule) generally expect net with equal prominence. Also state the exact period end date.
+- **Benchmark:** The S&P comparison flatters the Sharpe but isn't like-for-like, since merger arb is a low-vol, low-beta strategy. A merger arbitrage index (e.g. HFRI Merger Arbitrage) would be a more defensible peer comparison, and sophisticated LPs will likely make it themselves. You could include both.
+- **Tail risk:** Merger arb has a known return profile of many small gains and occasional sharp losses on broken deals, and three years is a short sample. Version 2 acknowledges this implicitly. I'd avoid words like "consistent," "low-risk," or "protected," since deal-level hedges address market exposure, not deal breaks.
+- **Disclaimer:** Add the standard past-performance language nearby.
+
+I can also write a shorter, three-sentence version or adjust the tone to be warmer or more formal.

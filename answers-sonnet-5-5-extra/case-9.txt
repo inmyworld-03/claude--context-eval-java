@@ -1,0 +1,26 @@
+TASK:
+Need a short email to clients about a fee change. From 1 January, the management fee drops from 1.25% to 1.0% and the performance fee hurdle rises to 5%. Mention briefly that the strategy is unchanged: we sell short-dated volatility on G10 currency pairs, delta-hedged daily, which has returned 7.9% annualised over four years. Friendly and brief.
+
+ANSWER (claude-sonnet-5-5, effort xhigh):
+**Subject: Update to our fees from 1 January**
+
+Dear [Name],
+
+I hope you're well. A quick note on a change to our fees, effective 1 January:
+
+- **Management fee:** reducing from 1.25% to 1.0%
+- **Performance fee hurdle:** rising to 5%, so we only earn a performance fee once returns clear a higher bar
+
+The strategy itself is unchanged. We continue to sell short-dated volatility on G10 currency pairs, delta-hedged daily, which has returned 7.9% annualised over the past four years. Past performance is not a guide to future results.
+
+If you have any questions, just reply here or give me a call. I'm always happy to talk it through.
+
+Best regards,
+[Your name]
+[Firm]
+
+---
+
+Two things to check before sending:
+- **Net or gross:** state whether the 7.9% is net or gross of fees. Clients will likely wonder, and the new fee level may affect how they read it.
+- **Compliance:** depending on your jurisdiction, performance figures and fee changes may need specific disclosures or a set notice period, so it's worth a quick compliance check.
